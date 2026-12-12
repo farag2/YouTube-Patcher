@@ -17,6 +17,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@main
+        with:
+          # YouTube APK in the repository root is stored in Git LFS
+          lfs: true
 
       - name: Creating folders
         run: |
